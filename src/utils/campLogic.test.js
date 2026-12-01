@@ -6,7 +6,7 @@ import {
   saveAppState,
   clearAppState,
   sanitizeAppState,
-} from './storage';
+} from './storage.js';
 import {
   validateOnboardingForm,
   startSkillInState,
@@ -16,9 +16,9 @@ import {
   filterSkills,
   filterChallenges,
   deriveDashboardMetrics,
-} from './campLogic';
-import { SKILLS } from '../data/skills';
-import { CHALLENGES } from '../data/challenges';
+} from './campLogic.js';
+import { SKILLS } from '../data/skills.js';
+import { CHALLENGES } from '../data/challenges.js';
 
 function createMemoryStorage(initial = {}) {
   const store = { ...initial };

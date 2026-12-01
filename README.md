@@ -28,7 +28,7 @@ npm run dev
 Run unit tests for pure logic and storage sanitization:
 
 ```bash
-npx --yes tsx --test src/utils/campLogic.test.js
+npm test
 ```
 
 Build the production static bundle:

@@ -14,7 +14,6 @@ export const CHALLENGES = [
     category: 'Graphic Design',
     difficulty: 'Beginner',
     estimatedTime: '45 mins',
-    relatedSkillId: 'skill-graphic-design',
     interestTags: ['Design'],
     shortDescription:
       'Create an eye-catching flyer for an imaginary neighborhood outdoor movie night or art market.',
@@ -38,7 +37,6 @@ export const CHALLENGES = [
     category: 'Content Creation',
     difficulty: 'Beginner',
     estimatedTime: '40 mins',
-    relatedSkillId: 'skill-content-creation',
     interestTags: ['Content Creation'],
     shortDescription:
       'Script and storyboard a crisp half-minute explainer teaching one surprising everyday fact.',
@@ -62,7 +60,6 @@ export const CHALLENGES = [
     category: 'Web Development',
     difficulty: 'Intermediate',
     estimatedTime: '90 mins',
-    relatedSkillId: 'skill-web-dev',
     interestTags: ['Coding'],
     shortDescription:
       'Code a clean single-page site introducing yourself, three favorite projects, and a contact link.',
@@ -86,7 +83,6 @@ export const CHALLENGES = [
     category: 'Web Development',
     difficulty: 'Beginner',
     estimatedTime: '30 mins',
-    relatedSkillId: 'skill-ai-literacy',
     interestTags: ['Coding', 'Problem-Solving'],
     shortDescription:
       'Write a small JavaScript function that tallies summer reading minutes and reports the weekly streak.',
@@ -110,7 +106,6 @@ export const CHALLENGES = [
     category: 'Communication',
     difficulty: 'Beginner',
     estimatedTime: '25 mins',
-    relatedSkillId: 'skill-public-speaking',
     interestTags: ['Communication'],
     shortDescription:
       'Prepare and deliver a 60-second mini-talk about a book, invention, or place that inspires you.',
@@ -134,7 +129,6 @@ export const CHALLENGES = [
     category: 'Community Impact',
     difficulty: 'Intermediate',
     estimatedTime: '60 mins',
-    relatedSkillId: 'skill-problem-solving',
     interestTags: ['Entrepreneurship', 'Problem-Solving'],
     shortDescription:
       'Identify one everyday friction in your neighborhood or school and sketch a practical, low-cost fix.',

@@ -398,10 +398,6 @@ img {
   font-size: 13px;
 }
 
-.btn--full {
-  width: 100%;
-}
-
 /* Cards & Grids */
 .grid-3 {
   display: grid;
